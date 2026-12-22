@@ -29,7 +29,7 @@
   <img src="screenshot.png" width="720" alt="主界面截图">
 </p>
 
-> 将你的界面截图命名为 `screenshot.png` 放在仓库根目录，即可在此处显示；未上传时不会影响 README 其他内容。
+> 将界面截图命名为 `screenshot.png` 放在仓库根目录即可在此处显示。
 
 ## 功能特性
 
@@ -55,12 +55,12 @@
 
 ```bash
 pip install opencv-python numpy tkinterdnd2 pillow
-
+```
 
 ## 源码运行
 
 ```bash
-python senbonzakura_ascii_player.py
+python video_to_ascii.py
 ```
 
 ## 自定义语言包
@@ -80,7 +80,7 @@ python senbonzakura_ascii_player.py
 ```
 
 未填写的字段会自动回退到内置简体中文。
----
+
 ## 打包为 EXE
 
 安装打包工具：
@@ -103,7 +103,7 @@ img.save("icon.png")
 执行打包命令：
 
 ```bash
-python -m PyInstaller --noconfirm --clean -F -w --name "VideoToASCII" --icon="app.ico" --version-file="version_info.txt" --add-data "app.ico;." --add-data "icon.png;." senbonzakura_ascii_player.py
+python -m PyInstaller --noconfirm --clean -F -w --name "VideoToASCII" --icon="app.ico" --version-file="version_info.txt" --add-data "app.ico;." --add-data "icon.png;." video_to_ascii.py
 ```
 
 生成文件位于 `dist/VideoToASCII.exe`。
@@ -112,7 +112,7 @@ python -m PyInstaller --noconfirm --clean -F -w --name "VideoToASCII" --icon="ap
 
 ```text
 Video-to-ASCII/
-├── senbonzakura_ascii_player.py
+├── video_to_ascii.py
 ├── version_info.txt
 ├── app.ico
 ├── icon.png
@@ -120,6 +120,7 @@ Video-to-ASCII/
 ├── LICENSE
 └── README.md
 ```
----
+
 ## License
+
 MIT License © 2026 bilibili雲鲤制作
