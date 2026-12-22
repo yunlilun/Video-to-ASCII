@@ -1,3 +1,4 @@
+```markdown
 # Video to ASCII Color CMD Player
 
 视频转 ASCII 彩色命令行播放器。支持 GUI 拖放视频、选择字符分辨率、多种终端色彩模式、帧率限制、转换耗时与 ETA 计算，转换完成后自动弹出独立 CMD 窗口播放，并支持同步播放原视频声音。
@@ -26,8 +27,98 @@
 - 支持同步播放声音：优先 Windows MCI，失败时尝试 ffplay，不可用时仅播放画面
 - 支持中英文界面切换，支持加载外部 JSON 自定义语言包
 - 完整运行日志输出，不静默处理
+- 主窗口标题包含作者、B站主页、MIT 协议和 GitHub 地址
 
 ## 环境依赖
 
 ```bash
 pip install opencv-python numpy tkinterdnd2 pillow
+```
+
+## 源码运行
+
+```bash
+python senbonzakura_ascii_player.py
+```
+
+## 自定义语言包
+
+支持加载外部 `.json` 语言文件。示例 `ja_JP.json`：
+
+```json
+{
+  "_code": "ja_JP",
+  "_name": "日本語",
+  "app_title": "動画をASCIIカラーCMDプレイヤーに変換",
+  "drop_hint": "ここに動画をドラッグしてください",
+  "btn_choose": "動画を選択",
+  "btn_cancel": "キャンセル",
+  "status_wait": "動画を待機中..."
+}
+```
+
+未填写的字段会自动回退到内置简体中文。
+
+## 打包为 EXE
+
+安装打包工具：
+
+```bash
+pip install pyinstaller pillow
+```
+
+生成多尺寸图标：
+
+```python
+from PIL import Image
+
+img = Image.open("256.ico").convert("RGBA")
+sizes = [(256, 256), (128, 128), (64, 64), (48, 48), (32, 32), (16, 16)]
+img.save("app.ico", format="ICO", sizes=sizes)
+img.save("icon.png")
+```
+
+执行打包命令：
+
+```bash
+python -m PyInstaller --noconfirm --clean -F -w --name "VideoToASCII" --icon="app.ico" --version-file="version_info.txt" --add-data "app.ico;." --add-data "icon.png;." senbonzakura_ascii_player.py
+```
+
+生成文件位于 `dist/VideoToASCII.exe`。
+
+## 目录结构
+
+```text
+Video-to-ASCII/
+├── senbonzakura_ascii_player.py
+├── version_info.txt
+├── app.ico
+├── icon.png
+├── LICENSE
+└── README.md
+```
+
+## License
+
+MIT License © 2026 bilibili雲鲤制作
+```
+
+### 顺便检查仓库里的其他文件
+
+截图只展示了 `README.md`。如果仓库里其他文件也还没上传，建议确认包含：
+
+- `senbonzakura_ascii_player.py`
+- `version_info.txt`
+- `LICENSE`
+- `README.md`
+- `app.ico` / `icon.png`
+
+不要把 `build/`、`dist/`、`__pycache__/` 和 69MB 的 `VideoToASCII.exe` 直接传进 Git 仓库；EXE 建议到 GitHub 页面右侧的 **Releases** 里作为附件发布。`.gitignore` 可以写：
+
+```gitignore
+build/
+dist/
+__pycache__/
+*.pyc
+*.spec
+```
