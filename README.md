@@ -1,7 +1,7 @@
 # Video to ASCII Color CMD Player
 
 <p align="center">
-  <img src="ICO/5.png" width="140" alt="Video to ASCII Icon">
+  <img src="ico/5.png" width="140" alt="Video to ASCII Icon">
 </p>
 
 <p align="center">
@@ -26,17 +26,17 @@
 ## 界面预览
 
 <p align="center">
-  <img src="ICO/2.png" width="720" alt="主界面截图">
+  <img src="ico/2.png" width="720" alt="主界面截图">
 </p>
 
 <p align="center">
-  <img src="ICO/3.png" width="720" alt="转换进度截图">
+  <img src="ico/3.png" width="720" alt="转换进度截图">
 </p>
 
 ## CMD 播放效果
 
 <p align="center">
-  <img src="ICO/4.png" width="720" alt="CMD 播放截图">
+  <img src="ico/4.png" width="720" alt="CMD 播放截图">
 </p>
 
 ## 功能特性
@@ -120,7 +120,7 @@ python -m PyInstaller --noconfirm --clean -F -w --name "VideoToASCII" --icon="ap
 
 ```text
 Video-to-ASCII/
-├── ICO/
+├── ico/
 │   ├── 1.png
 │   ├── 2.png
 │   ├── 3.png
@@ -135,4 +135,3 @@ Video-to-ASCII/
 ## License
 
 MIT License © 2026 bilibili雲鲤制作
-```
