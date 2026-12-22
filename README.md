@@ -1,4 +1,4 @@
-```markdown
+```
 # Video to ASCII Color CMD Player
 
 视频转 ASCII 彩色命令行播放器。支持 GUI 拖放视频、选择字符分辨率、多种终端色彩模式、帧率限制、转换耗时与 ETA 计算，转换完成后自动弹出独立 CMD 窗口播放，并支持同步播放原视频声音。
