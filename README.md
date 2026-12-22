@@ -1,5 +1,20 @@
-```
+```markdown
 # Video to ASCII Color CMD Player
+
+<p align="center">
+  <img src="icon.png" width="140" alt="Video to ASCII Icon">
+</p>
+
+<p align="center">
+  <a href="https://github.com/yunlilun/Video-to-ASCII/releases">
+    <img src="https://img.shields.io/github/v/release/yunlilun/Video-to-ASCII?style=flat-square&color=blue" alt="Release">
+  </a>
+  <a href="LICENSE">
+    <img src="https://img.shields.io/badge/license-MIT-green?style=flat-square" alt="License">
+  </a>
+  <img src="https://img.shields.io/badge/language-Python%203-blue?style=flat-square" alt="Python 3">
+  <img src="https://img.shields.io/badge/platform-Windows-lightgrey?style=flat-square" alt="Windows">
+</p>
 
 视频转 ASCII 彩色命令行播放器。支持 GUI 拖放视频、选择字符分辨率、多种终端色彩模式、帧率限制、转换耗时与 ETA 计算，转换完成后自动弹出独立 CMD 窗口播放，并支持同步播放原视频声音。
 
@@ -8,6 +23,14 @@
 - GitHub：https://github.com/yunlilun/Video-to-ASCII
 - 协议：MIT License
 - 版本：1.0.0
+
+## 界面预览
+
+<p align="center">
+  <img src="screenshot.png" width="720" alt="主界面截图">
+</p>
+
+> 将你的界面截图命名为 `screenshot.png` 放在仓库根目录，即可在此处显示；未上传时不会影响 README 其他内容。
 
 ## 功能特性
 
@@ -58,7 +81,7 @@ python senbonzakura_ascii_player.py
 ```
 
 未填写的字段会自动回退到内置简体中文。
-
+---
 ## 打包为 EXE
 
 安装打包工具：
@@ -94,10 +117,10 @@ Video-to-ASCII/
 ├── version_info.txt
 ├── app.ico
 ├── icon.png
+├── screenshot.png
 ├── LICENSE
 └── README.md
 ```
-
+---
 ## License
-
 MIT License © 2026 bilibili雲鲤制作
