@@ -1,4 +1,3 @@
-```markdown
 # Video to ASCII Color CMD Player
 
 <p align="center">
