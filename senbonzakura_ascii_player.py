@@ -1,4 +1,3 @@
-# -*- coding: utf-8 -*-
 # 作者: bilibili雲鲤制作
 # B站主页: https://space.bilibili.com/3537124032777001
 # 协议: MIT License
@@ -22,7 +21,6 @@ import tkinter as tk
 from tkinter import ttk, messagebox, filedialog, scrolledtext
 from tkinterdnd2 import DND_FILES, TkinterDnD
 
-# 全局配置
 APP_VERSION = "1.0.0"
 AUTHOR_NAME = "bilibili雲鲤制作"
 BILIBILI_URL = "https://space.bilibili.com/3537124032777001"
@@ -43,7 +41,6 @@ WIDTH_KEYS = ["40", "60", "80", "100", "120", "160", "custom"]
 COLOR_KEYS = ["mono", "ansi16", "ansi256", "truecolor24", "truecolor48"]
 FPS_KEYS = ["follow", "15", "24", "30", "60"]
 
-# 内置语言包
 BUILTIN_LANG_PACKS = {
     "zh_CN": {
         "_name": "简体中文",
@@ -283,7 +280,6 @@ def set_app_icon(root):
                 pass
 
 
-# 音频播放
 class AudioPlayer:
     def __init__(self, media_path, t_func):
         self.media_path = media_path
@@ -350,7 +346,6 @@ class AudioPlayer:
         self.started = False
 
 
-# CMD 播放模式
 def play_in_cmd(meta_file, cache_file):
     ensure_console_attached()
 
@@ -375,6 +370,7 @@ def play_in_cmd(meta_file, cache_file):
     height = meta['height']
     fps = meta['fps']
     color_key = meta['color_key']
+    color_display = meta.get('color_display', color_key)
     video_path = meta['video_path']
     play_audio = meta['play_audio']
     total_frames = meta['written_frames']
@@ -390,8 +386,7 @@ def play_in_cmd(meta_file, cache_file):
         enable_windows_ansi()
 
     print(ct("cmd_playing", path=video_path), flush=True)
-    mode_display = I18N.packs.get(meta.get("lang_code", "zh_CN"), {}).get(f"color_{color_key}", color_key)
-    print(ct("cmd_mode_info", mode=mode_display, w=width, h=height, fps=fps, total=total_frames), flush=True)
+    print(ct("cmd_mode_info", mode=color_display, w=width, h=height, fps=fps, total=total_frames), flush=True)
     print(ct("cmd_est_dur", dur=format_time(total_frames / max(fps, 0.1))), flush=True)
     print(ct("cmd_ctrl_c"), flush=True)
 
@@ -490,7 +485,6 @@ def play_in_cmd(meta_file, cache_file):
     input(ct("cmd_press_enter"))
 
 
-# 转换辅助函数
 def quantize_color_16(rgb):
     h, w, _ = rgb.shape
     flat = rgb.reshape(-1, 3).astype(np.float32)
@@ -554,7 +548,6 @@ def build_frame_bytes(frame_bgr, target_w, target_h, color_key):
         return idx_bytes + rgb8.tobytes()
 
 
-# 主 GUI
 class VideoAsciiGUI:
     def __init__(self, root):
         self.root = root
@@ -951,6 +944,7 @@ class VideoAsciiGUI:
             "height": target_h,
             "fps": play_fps,
             "color_key": color_key,
+            "color_display": color_display,
             "lang_code": lang_code_snapshot,
             "cmd_strings": cmd_strings,
             "video_path": video_path,
