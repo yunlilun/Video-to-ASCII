@@ -1,4 +1,3 @@
-```markdown
 # Video to ASCII Color CMD Player
 
 <p align="center">
@@ -56,7 +55,7 @@
 
 ```bash
 pip install opencv-python numpy tkinterdnd2 pillow
-```
+
 
 ## 源码运行
 
