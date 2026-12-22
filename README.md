@@ -101,24 +101,3 @@ Video-to-ASCII/
 ## License
 
 MIT License © 2026 bilibili雲鲤制作
-```
-
-### 顺便检查仓库里的其他文件
-
-截图只展示了 `README.md`。如果仓库里其他文件也还没上传，建议确认包含：
-
-- `senbonzakura_ascii_player.py`
-- `version_info.txt`
-- `LICENSE`
-- `README.md`
-- `app.ico` / `icon.png`
-
-不要把 `build/`、`dist/`、`__pycache__/` 和 69MB 的 `VideoToASCII.exe` 直接传进 Git 仓库；EXE 建议到 GitHub 页面右侧的 **Releases** 里作为附件发布。`.gitignore` 可以写：
-
-```gitignore
-build/
-dist/
-__pycache__/
-*.pyc
-*.spec
-```
