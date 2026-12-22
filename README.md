@@ -139,6 +139,7 @@
 
 - **最新发行版页面**：https://github.com/yunlilun/Video-to-ASCII/releases/latest
 - **直接下载 EXE**：https://github.com/yunlilun/Video-to-ASCII/releases/download/v1.0.0/VideoToASCII.exe
+- [![Download](https://img.shields.io/badge/Download-VideoToASCII.exe-brightgreen?style=flat-square)](https://github.com/yunlilun/Video-to-ASCII/releases/latest)
 
 下载 `VideoToASCII.exe` 后双击运行，将视频文件拖入窗口即可自动转换并在新 CMD 窗口中播放。
 
