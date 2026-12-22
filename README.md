@@ -1,7 +1,8 @@
+```markdown
 # Video to ASCII Color CMD Player
 
 <p align="center">
-  <img src="icon.png" width="140" alt="Video to ASCII Icon">
+  <img src="ICO/5.png" width="140" alt="Video to ASCII Icon">
 </p>
 
 <p align="center">
@@ -26,10 +27,18 @@
 ## 界面预览
 
 <p align="center">
-  <img src="screenshot.png" width="720" alt="主界面截图">
+  <img src="ICO/2.png" width="720" alt="主界面截图">
 </p>
 
-> 将界面截图命名为 `screenshot.png` 放在仓库根目录即可在此处显示。
+<p align="center">
+  <img src="ICO/3.png" width="720" alt="转换进度截图">
+</p>
+
+## CMD 播放效果
+
+<p align="center">
+  <img src="ICO/4.png" width="720" alt="CMD 播放截图">
+</p>
 
 ## 功能特性
 
@@ -112,15 +121,19 @@ python -m PyInstaller --noconfirm --clean -F -w --name "VideoToASCII" --icon="ap
 
 ```text
 Video-to-ASCII/
-├── video_to_ascii.py
-├── version_info.txt
-├── app.ico
-├── icon.png
-├── screenshot.png
+├── ICO/
+│   ├── 1.png
+│   ├── 2.png
+│   ├── 3.png
+│   ├── 4.png
+│   └── 5.png
+├── .gitignore
 ├── LICENSE
-└── README.md
+├── README.md
+└── video_to_ascii.py
 ```
 
 ## License
 
 MIT License © 2026 bilibili雲鲤制作
+```
